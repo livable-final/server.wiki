@@ -1,4 +1,4 @@
-## (1) Commit
+## 📌 커밋
 
 ```java
 Feat: title (#issue)
@@ -24,7 +24,7 @@ body (...)
 
 <br>
 
-## (2) Merge
+## 📌 머지
 
 - **스쿼시머지 사용**
     - **스쿼시머지 메시지 컨벤션** (얘는 큰 머지 커밋이 작은 커밋들을 감싸고 있어서 정하는게…)
@@ -36,7 +36,7 @@ body (...)
 
 <br>
 
-## (3) Issue
+## 📌 이슈
 
 - 제목 알아서 짓기
 - develop (기능개발)
@@ -48,7 +48,7 @@ body (...)
 
 <br>
 
-## (4) Branch Naming
+## 📌 브랜치명
 
 ```java
 Prefix/#IssueNumber-작업도메인
