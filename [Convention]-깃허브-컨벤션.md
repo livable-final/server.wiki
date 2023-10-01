@@ -38,7 +38,6 @@ body (...)
 
 ## 📌 Issue
 
-- 제목 알아서 짓기
 - develop (기능개발)
 - document (개발관련 문서 ex. 이슈 컨벤션을 이슈로 달아놔도 될 듯?)
 - enhancement (개선)
